@@ -44,7 +44,7 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
+    backgroundColor: '#dc35',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -61,7 +61,7 @@ marginBottom:20,
     marginBotton:30,
   },
   button:{
-backgroundColor:"#007bff",
+backgroundColor:"#dc3",
 paddingVertical:15,
 paddingHorizontal:40,
 borderRadius:10,
@@ -79,7 +79,7 @@ gap:6,
 
   },
   resetButton:{
-    backgroundColor:"#dc3545"
+    backgroundColor:"#000"
   },
 
 });
